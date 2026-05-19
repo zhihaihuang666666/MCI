@@ -11,8 +11,8 @@ import streamlit.components.v1 as components
 
 
 ## ===================== 加载模型 =====================##
-model_diabetes = joblib.load("C:/Users/HZH/Desktop/糖尿病和MCI/模型部署/rf_model_1.pkl")   # 糖尿病模型
-model_prediabetes = joblib.load("C:/Users/HZH/Desktop/糖尿病和MCI/模型部署/rf_model_2.pkl") # 糖尿病前期模型
+model_diabetes = joblib.load("rf_model_1.pkl")   # 糖尿病模型
+model_prediabetes = joblib.load("rf_model_2.pkl") # 糖尿病前期模型
 # 简单查看两个模型的特征
 print("糖尿病模型特征：", model_diabetes.feature_names_in_)
 print("糖尿病前期模型特征：", model_prediabetes.feature_names_in_)
