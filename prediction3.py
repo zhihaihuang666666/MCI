@@ -8,10 +8,10 @@ from sklearn.ensemble import RandomForestClassifier
 
 
 ## ===================== 加载模型 =====================##
-model_diabetes = joblib.load("C:/Users/HZH/Desktop/糖尿病和MCI二修/模型部署/rf_model_2.pkl")    # 糖尿病模型
-model_prediabetes = joblib.load("C:/Users/HZH/Desktop/糖尿病和MCI二修/模型部署/rf_model_1.pkl") # 糖尿病前期模型
-#model_diabetes = joblib.load("rf_model_2.pkl")    # 糖尿病模型
-#model_prediabetes = joblib.load("rf_model_1.pkl") # 糖尿病前期模型
+#model_diabetes = joblib.load("C:/Users/HZH/Desktop/糖尿病和MCI二修/模型部署/rf_model_2.pkl")    # 糖尿病模型
+#model_prediabetes = joblib.load("C:/Users/HZH/Desktop/糖尿病和MCI二修/模型部署/rf_model_1.pkl") # 糖尿病前期模型
+model_diabetes = joblib.load("rf_model_2.pkl")    # 糖尿病模型
+model_prediabetes = joblib.load("rf_model_1.pkl") # 糖尿病前期模型
 #streamlit run "C:/Users/HZH/Desktop/糖尿病和MCI二修/模型部署/prediction.py"
 
 # 简单查看两个模型的特征
