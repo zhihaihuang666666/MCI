@@ -196,7 +196,7 @@ def main():
         label_visibility="collapsed",
     )
     config = MODEL_CONFIG[model_option]
-    st.title(f"MCI identification in individuals with {model_option.lower()}")
+    st.title(f"MCI screening in individuals with {model_option.lower()}")
 
     try:
         model = model_diabetes if model_option == "Diabetes" else model_prediabetes
